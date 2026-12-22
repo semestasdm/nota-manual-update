@@ -1,6 +1,6 @@
 {
- "version": "2.2",
- "html": "https://semestasdm.github.io/nota-manual-update/Nota-Manual-2.2.html",
- "sha256": "73d70c80f7c1edd4f900e9b9e07d7eae10edac0dbf5f17f567646e2fc7afd340",
- "notes": "Papan kurs untuk layar TV"
+ "version": "2.3",
+ "html": "https://semestasdm.github.io/nota-manual-update/Nota-Manual-2.3.html",
+ "sha256": "f3e5d83eb07c785a38d565bc3f27624ec9b705d19013bcc32d1f46bd9cf239be",
+ "notes": "Sinkron kurs papan via Google Sheet"
 }
